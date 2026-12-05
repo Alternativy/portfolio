@@ -25,6 +25,22 @@ h1{font-weight:700;font-size:clamp(36px,7vw,84px);line-height:1.04;margin:14px 0
 .desc{max-width:52ch;color:var(--mm-gris-suave);font-size:18px;margin:0 0 28px}
 .meta{display:flex;gap:28px;flex-wrap:wrap;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.08em}
 .meta span b{color:var(--mm-verde);font-size:22px;margin-right:8px}
+
+.about{padding:clamp(52px,8vw,96px) 0;background:var(--mm-gris);color:var(--mm-azul);position:relative;overflow:hidden}
+.about::after{content:"";position:absolute;right:-90px;bottom:-170px;width:340px;height:340px;border:2px solid rgba(0,33,71,.12);border-radius:50%}
+.about .wrap{position:relative;z-index:1}
+.about-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.72fr);gap:clamp(28px,6vw,80px);align-items:start}
+.about h2{font-size:clamp(34px,5vw,58px);line-height:1.04;margin:12px 0 22px;max-width:10ch}
+.about-copy{font-size:clamp(16px,1.5vw,19px);max-width:62ch;margin:0;color:rgba(0,33,71,.82)}
+.about .etq{color:#087c49}
+.about-skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
+.about-skills span{border:1px solid rgba(0,33,71,.22);border-radius:999px 999px 999px 8px;padding:9px 13px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.about-tools{padding:24px;border-radius:24px 24px 24px 58px;background:var(--mm-azul);color:var(--mm-gris)}
+.about-tools h3{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mm-verde);margin:0 0 16px}
+.about-tools p{font-size:clamp(20px,2vw,26px);line-height:1.3;margin:0;font-weight:700}
+.about-tools small{display:block;color:var(--mm-gris-suave);margin-top:16px;font-size:13px}
+@media(max-width:720px){.about-layout{grid-template-columns:1fr}.about-tools{max-width:520px}}
+
 .barra{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--mm-azul);border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:14px 0}
 .barra .wrap{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
@@ -86,6 +102,30 @@ footer a{font-weight:700;border-bottom:0}
     referrerpolicy="strict-origin-when-cross-origin"
     allowfullscreen
   ></iframe>
+</section>
+
+<section class="about" id="sobre-mi" aria-labelledby="about-title">
+  <div class="wrap about-layout">
+    <div>
+      <p class="etq">Perfil profesional</p>
+      <h2 id="about-title">Sobre mí</h2>
+      <p class="about-copy">Soy Técnico en Publicidad y estudiante de Audiovisión en la UNLa, con mención en Postproducción de Imagen. Trabajo en edición y montaje, corrección de color, motion graphics, subtitulado y edición de audio. Mi flujo de trabajo combina Premiere Pro, After Effects y DaVinci Resolve. También tengo experiencia en organización y respaldo de material durante producción, adaptación de piezas a distintos formatos y uso de proxies para editar y trabajar el color de material 4K en equipos de recursos limitados. Me interesa la postproducción como una instancia narrativa: construir ritmo, continuidad y una identidad visual y sonora acorde a cada pieza.</p>
+      <div class="about-skills" aria-label="Áreas de trabajo">
+        <span>Edición y montaje</span>
+        <span>Corrección de color</span>
+        <span>Motion graphics</span>
+        <span>Edición de audio</span>
+        <span>Subtitulado</span>
+        <span>Proxies y gestión de media</span>
+        <span>Versionado multiformato</span>
+      </div>
+    </div>
+    <aside class="about-tools" aria-label="Herramientas principales">
+      <h3>Herramientas</h3>
+      <p>Premiere Pro<br>After Effects<br>DaVinci Resolve</p>
+      <small>Edición · Composición · Color</small>
+    </aside>
+  </div>
 </section>
 
 <div class="barra">
